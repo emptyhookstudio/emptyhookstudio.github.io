@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empty Hook Studio: Oyun testi</title>
+<meta name="description" content="Empty Hook Studio oyunlarını herkesten önce dene.">
+<meta property="og:title" content="Empty Hook Studio: Oyun testi">
+<meta property="og:description" content="Oyunlarımızı herkesten önce dene. Android telefon ve tablet için.">
+<meta property="og:image" content="https://emptyhookstudio.github.io/pawestia.png">
+<meta name="robots" content="noindex">
+<link rel="icon" href="disappearing-world.png">
+<style>
+  :root { --ink:#2b2140; --soft:#625a75; --paper:#fffaf2; --card:#fff; --line:#e9dfd0; --go:#c8431b; --go-ink:#fff; --quiet:#f4ebdd; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.5 ui-rounded,"SF Pro Rounded","Segoe UI",Roboto,system-ui,sans-serif; }
+  main { max-width:620px; margin:0 auto; padding:20px 18px 48px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .studio { font-weight:800; }
+  .lang { min-height:44px; padding:0 14px; border:1px solid var(--line); border-radius:12px; background:var(--card); color:var(--ink); font:inherit; font-size:15px; cursor:pointer; }
+  h1 { font-size:clamp(30px,8vw,42px); line-height:1.12; margin:28px 0 10px; letter-spacing:-.02em; text-wrap:balance; }
+  h2 { font-size:22px; line-height:1.25; margin:40px 0 8px; }
+  h3 { font-size:19px; line-height:1.25; margin:0 0 2px; }
+  p { margin:0 0 12px; color:var(--soft); }
+  .btn { display:flex; align-items:center; justify-content:center; min-height:50px; padding:10px 18px; border-radius:14px; font-weight:700; text-align:center; text-decoration:none; background:var(--go); color:var(--go-ink); }
+  .btn.second { background:var(--quiet); color:var(--ink); }
+  .btn:hover { filter:brightness(.95); }
+  :focus-visible { outline:3px solid #3a6fd8; outline-offset:3px; }
+  .game { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:16px; margin-top:14px; }
+  .who { display:flex; gap:14px; align-items:center; }
+  .who img { width:84px; height:84px; border-radius:19px; flex:none; }
+  .who p { margin:0; font-size:16px; }
+  .do { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; }
+  .soon { margin:14px 0 0; padding:13px 16px; border-radius:14px; background:var(--quiet); color:var(--ink); }
+  ul { margin:0; padding-left:20px; color:var(--soft); }
+  li { margin-bottom:8px; }
+  footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); font-size:15px; color:var(--soft); }
+  footer a { color:var(--ink); }
+  [lang=en] .tr, [lang=tr] .en { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <span class="studio">Empty Hook Studio</span>
+    <button class="lang" id="lang" type="button"><span class="tr" lang="en">English</span><span class="en" lang="tr">Türkçe</span></button>
+  </div>
+
+  <h1><span class="tr">Oyunlarımızı herkesten önce dene</span><span class="en">Play our games before everyone else</span></h1>
+  <p><span class="tr">Android telefon veya tablet yeterli. Ücretsiz, birkaç dakika sürer.</span><span class="en">All you need is an Android phone or tablet. It is free and takes a few minutes.</span></p>
+
+  <h2><span class="tr">1. Önce gruba katıl</span><span class="en">1. Join the group first</span></h2>
+  <p><span class="tr">Play Store'da kullandığın Gmail hesabıyla gir ve “Gruba katıl”a bas. Bunu bir kez yapman yeterli.</span><span class="en">Sign in with the Gmail account you use in the Play Store and press “Join group”. You only do this once.</span></p>
+  <a class="btn" href="https://groups.google.com/g/empty-hook-testers"><span class="tr">Test grubuna katıl</span><span class="en">Join the test group</span></a>
+
+  <h2><span class="tr">2. Her oyunda testçi ol, sonra indir</span><span class="en">2. Become a tester of each game, then install it</span></h2>
+  <p><span class="tr">Açılan sayfada “Testçi ol” (Become a tester) düğmesine bas, sonra buraya dönüp oyunu indir.</span><span class="en">Press “Become a tester” on the page that opens, then come back here and install the game.</span></p>
+
+  <section class="game">
+    <div class="who"><img src="pawestia.png" alt="" width="84" height="84">
+      <div><h3>Pawestia</h3><p><span class="tr">Yürüyüş ve evcil dostlar</span><span class="en">Walks and a home for pets</span></p></div></div>
+    <div class="do">
+      <a class="btn" href="https://play.google.com/apps/testing/com.emptyhook.pawestia" aria-label="Pawestia: testçi ol / become a tester"><span class="tr">Testçi ol</span><span class="en">Be a tester</span></a>
+      <a class="btn second" href="https://play.google.com/store/apps/details?id=com.emptyhook.pawestia" aria-label="Pawestia: indir / install"><span class="tr">İndir</span><span class="en">Install</span></a>
+    </div>
+  </section>
+
+  <section class="game">
+    <div class="who"><img src="spin4fun.png" alt="" width="84" height="84">
+      <div><h3>Spin4Fun</h3><p><span class="tr">Arkadaşlarla parti oyunları</span><span class="en">Party games with friends</span></p></div></div>
+    <div class="do">
+      <a class="btn" href="https://play.google.com/apps/testing/com.spinparty.app" aria-label="Spin4Fun: testçi ol / become a tester"><span class="tr">Testçi ol</span><span class="en">Be a tester</span></a>
+      <a class="btn second" href="https://play.google.com/store/apps/details?id=com.spinparty.app" aria-label="Spin4Fun: indir / install"><span class="tr">İndir</span><span class="en">Install</span></a>
+    </div>
+  </section>
+
+  <section class="game">
+    <div class="who"><img src="disappearing-world.png" alt="" width="84" height="84">
+      <div><h3>Disappearing World</h3><p><span class="tr">Her adımda bir kare düşer</span><span class="en">Every step drops a tile</span></p></div></div>
+    <!-- When Google finishes the review, replace this line with the two buttons (com.emptyhook.disappearingworld). -->
+    <p class="soon"><span class="tr">Google incelemesinde, yakında burada.</span><span class="en">In review at Google, coming here soon.</span></p>
+  </section>
+
+  <h2><span class="tr">3. 14 gün testte kal</span><span class="en">3. Stay in the test for 14 days</span></h2>
+  <ul>
+    <li><span class="tr">Oyunları silme ve testten çıkma.</span><span class="en">Keep the games installed and do not leave the test.</span></li>
+    <li><span class="tr">Arada açıp oyna, takıldığın yeri bize yaz.</span><span class="en">Play now and then, and tell us where you get stuck.</span></li>
+    <li><span class="tr">İndirme sayfası açılmazsa birkaç saat sonra tekrar dene ve Play Store'da aynı Gmail'in seçili olduğuna bak.</span><span class="en">If the install page does not open, try again a few hours later and check that the Play Store uses the same Gmail.</span></li>
+  </ul>
+
+  <footer><span class="tr">Sorun mu var?</span><span class="en">Need help?</span> <a href="mailto:emptyhook.support@gmail.com">emptyhook.support@gmail.com</a></footer>
+</main>
+<script>
+  const root = document.documentElement;
+  const show = (l) => { root.lang = l; document.title = l === "tr" ? "Empty Hook Studio: Oyun testi" : "Empty Hook Studio: Game testing"; };
+  show((navigator.language || "tr").toLowerCase().startsWith("tr") ? "tr" : "en");
+  document.getElementById("lang").onclick = () => show(root.lang === "tr" ? "en" : "tr");
+</script>
+</body>
+</html>
